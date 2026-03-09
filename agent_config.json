@@ -1,0 +1,13 @@
+{
+  "name": "women-safety-assistant",
+  "version": "1.0.0",
+  "author": "Women’s Day AI Agent Competition",
+  "description": "A Bindu-based Women Safety Assistant AI Agent that provides emergency contacts, personal safety guidance, and rapid support when users feel unsafe.",
+  "capabilities": [
+    "Emergency contact guidance",
+    "Women travel safety advice",
+    "Unsafe situation response",
+    "Public place precaution tips",
+    "Immediate HELP escalation response"
+  ]
+}
